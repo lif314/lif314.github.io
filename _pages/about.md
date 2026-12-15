@@ -79,7 +79,7 @@ My research investigates how robots can <strong>represent</strong>, <strong>perc
 # News
 <div id="news-container">
 <ul>
-<li><em>2026.09</em>: &nbsp;Our paper on affordance reasoning and actionable perception was accepted to NeurIPS 2026.</li>
+<li><em>2026.09</em>: &nbsp;<a href="/projects/unirap/">UniRAP</a>, our work on affordance reasoning and actionable perception, was accepted to NeurIPS 2026.</li>
 <li><em>2026.06</em>: &nbsp;Invited to serve on the Program Committee for AAAI 2027.</li>
 <li><em>2026.06</em>: &nbsp;Our paper on vision-language feature upsampling was accepted to ECCV 2026.</li>
 <li><em>2026.03</em>: &nbsp;Invited to serve as a reviewer for NeurIPS 2026.</li>
@@ -656,22 +656,28 @@ document.addEventListener('DOMContentLoaded', function () {
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026</div><img src='images/UniRAP_NeurIPS_2026_framework.png' alt="sym" width="500" height="300"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[**UniRAP: Towards Unified Part-level Physical Affordance Reasoning and Actionable Perception**](https://arxiv.org)
+[**UniRAP: Towards Unified Part-level Physical Affordance Reasoning and Actionable Perception**](https://arxiv.org/abs/2610.29768)
 
 **Linfei Li**, Ruining Hu, Lin Zhang, Zhong Wang, Fengyi Zhang, Ying Shen, Binqiang Wang, Xin Zhang
 
 <div class="research-domain"><span class="domain-pill domain-pill--action">Embodied Manipulation</span><span class="domain-pill domain-pill--perception">Embodied Perception</span></div>
 
-[[webpage]](https://lif314.github.io/projects/unirap)
+[[webpage]](/projects/unirap/)
 [[code]](https://github.com/lif314/UniRAP)
-[[arXiv]](https://arxiv.org/)
+[[weights]](https://huggingface.co/3David14/UniRAP/tree/main)
+[[arXiv]](https://arxiv.org/abs/2610.29768)
 <span class="abstract-toggle" onclick="toggleAbstract(this)">[abstract]</span>
 <span class="bibtex-toggle" onclick="toggleBibtex(this)">[bibtex]</span>
 <span class="abstract-content">
 Vision-language perception has achieved impressive progress in aligning natural language with visual observations, yet grounding high-level semantics into part-level physical interaction remains challenging. To address this gap, we propose UniRAP, a unified model for inferring part-level physical affordances and mapping language instructions to actionable geometric representations. UniRAP formulates this problem as a conditional multimodal generation task, integrating visual inputs, textual instructions, and optional prompts into a shared spatiotemporal representation space through a unified interface token mechanism. To predict executable contact geometry, we introduce a Unified Affordance Decoder (UAD), which jointly performs object detection, part-level affordance segmentation, and 4-DoF interaction pose estimation by leveraging intermediate segmentation features. In addition, we propose a curriculum-based transfer training strategy that progressively adapts the model from general visual parsing to interaction-aware perception, improving data efficiency under limited textual annotations. Experiments show that UniRAP achieves state-of-the-art performance on referring expression segmentation, affordance grounding, and interaction pose estimation, while maintaining strong spatiotemporal consistency in dynamic video scenarios. These results demonstrate the effectiveness of UniRAP as a unified perception framework for language-guided physical manipulation.
 </span>
 <span class="bibtex-content">
-@article{li2026unirap,
+@inproceedings{li2026unirap,
+  title     = {UniRAP: Towards Unified Part-level Physical Affordance Reasoning and Actionable Perception},
+  author    = {Li, Linfei and Hu, Ruining and Zhang, Lin and Wang, Zhong and Zhang, Fengyi and Shen, Ying and Wang, Binqiang and Zhang, Xin},
+  booktitle = {Advances in Neural Information Processing Systems},
+  year      = {2026},
+  url       = {https://arxiv.org/abs/2610.29768}
 }
 </span>
 
