@@ -79,6 +79,7 @@ My research investigates how robots can <strong>represent</strong>, <strong>perc
 # News
 <div id="news-container">
 <ul>
+<li><em>2026.12</em>: &nbsp;<a href="#lifelongtouch">LifelongTouch</a>, our work on tactile representations that remain consistent across sensors as they age, was accepted to ICLR 2027.</li>
 <li><em>2026.09</em>: &nbsp;<a href="/projects/unirap/">UniRAP</a>, our work on affordance reasoning and actionable perception, was accepted to NeurIPS 2026.</li>
 <li><em>2026.06</em>: &nbsp;Invited to serve on the Program Committee for AAAI 2027.</li>
 <li><em>2026.06</em>: &nbsp;Our paper on vision-language feature upsampling was accepted to ECCV 2026.</li>
@@ -454,6 +455,9 @@ My research investigates how robots can <strong>represent</strong>, <strong>perc
   box-shadow: 0 7px 22px rgba(30, 41, 59, 0.05);
   transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
 }
+.paper-box[id] {
+  scroll-margin-top: 6rem;
+}
 .paper-box:hover {
   border-color: #c8d6e8 !important;
   box-shadow: 0 13px 30px rgba(30, 64, 110, 0.09);
@@ -651,6 +655,29 @@ document.addEventListener('DOMContentLoaded', function () {
 
 # Publications
 <p class="publications-note">Research threads are marked below to show how each project contributes to the trajectory from foundational representations to robot interaction.</p>
+
+<!-- 9 -->
+<div class='paper-box' id="lifelongtouch"><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><a href="images/lifelongtouch_teaser.png"><img src="images/lifelongtouch_teaser.png" alt="LifelongTouch compares four tactile sensors under lighting drift, stains, and wear for object classification, pose estimation, force estimation, and surface reconstruction." width="500" height="300"></a></div></div>
+<div class='paper-box-text' markdown="1">
+
+[**LifelongTouch: Lifecycle-Invariant Tactile Representation**](https://openreview.net/pdf?id=cAafuwRHAN)
+
+**Linfei Li**, Lin Zhang, Zhong Wang, Tianjun Zhang, Ying Shen
+
+<div class="research-domain"><span class="domain-pill domain-pill--representation">Tactile Representation</span><span class="domain-pill domain-pill--perception">Embodied Perception</span></div>
+
+Lighting changes, stains, and wear can make the same contact look different over time. LifelongTouch pairs each contact image with a no-contact image from the same sensor in its current state to isolate the geometry of the contact.
+
+[[PDF]](https://openreview.net/pdf?id=cAafuwRHAN)
+<span class="abstract-toggle" onclick="toggleAbstract(this)">[abstract]</span>
+<span class="abstract-content">
+Vision-based tactile sensors (VBTSs) provide rich contact information, yet their observations are susceptible to variations across sensors and state changes during long-term use. Existing tactile representation learning methods primarily focus on cross-sensor generalization, typically treating each sensor as a static domain and thus struggling with evolving sensor states during long-term deployment. To address this limitation, we propose <strong>LifelongTouch</strong>, a lifecycle-invariant tactile representation learning framework for generalization across sensors and lifecycle states. LifelongTouch jointly models contact observations and no-contact references under the current sensor state, and combines <em>reference-conditioned physical canonicalization</em>, <em>physical geometry supervision</em>, and <em>sensor-state physical alignment</em> to learn consistent physical representations across sensors and lifecycle states. Furthermore, we develop a lifecycle-aligned tactile simulation engine that provides cross-sensor, cross-state tactile observations with geometric supervision for representation learning. Experiments on object classification, contact pose estimation, force distribution estimation, and surface reconstruction demonstrate that LifelongTouch generalizes robustly to unseen sensors and lifecycle states, providing an effective approach toward reliable lifelong tactile perception. The data and code will be publicly released upon acceptance.
+</span>
+
+<small>Coming soon &middot; Webpage &middot; Code &middot; Data &middot; BibTeX</small>
+
+</div>
+</div>
 
 <!-- 8 -->
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026</div><img src='images/UniRAP_NeurIPS_2026_framework.png' alt="sym" width="500" height="300"></div></div>
