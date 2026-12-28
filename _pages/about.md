@@ -19,13 +19,13 @@ redirect_from:
 
 <div class="intro-card" markdown="1">
 <div class="intro-kicker">EMBODIED AI &nbsp;&middot;&nbsp; ROBOT LEARNING &nbsp;&middot;&nbsp; MULTIMODAL PERCEPTION</div>
-<div class="intro-title">Building multimodal intelligence for robots in the physical world.</div>
+<div class="intro-title">Helping robots follow instructions through vision and touch.</div>
 
 <!-- PhD -->
-I am a third-year PhD student in the [MAP-Group](https://cslinzhang.github.io/home/) at [Tongji University](https://en.tongji.edu.cn/p/#/), under the supervision of Prof. [Lin Zhang](https://scholar.google.com/citations?user=8VOk_S4AAAAJ&hl=en) and Prof. [Ying Shen](https://scholar.google.com/citations?user=A0N_mS0AAAAJ&hl=en). I obtained my bachelor’s degree from Tongji University in 2023, after which I began my doctoral studies.
+I am a fourth-year PhD student in Computer Science and Technology in the [MAP-Group](https://cslinzhang.github.io/home/) at [Tongji University](https://en.tongji.edu.cn/p/#/), advised by Prof. [Lin Zhang](https://scholar.google.com/citations?user=8VOk_S4AAAAJ&hl=en) and Prof. [Ying Shen](https://scholar.google.com/citations?user=A0N_mS0AAAAJ&hl=en). I earned my bachelor's degree in Software Engineering from Tongji in 2023.
 
 <!-- research interest -->
-My research investigates how robots can <strong>represent</strong>, <strong>perceive</strong>, and ultimately <strong>act in</strong> the physical world. I develop continuous multimodal representations, build spatial and semantic perception systems, and translate language-grounded understanding into actionable geometry for robotic manipulation.
+I study how robots decide <strong>where and how to grasp an object</strong> from a spoken or written instruction. I develop vision-language models that identify the relevant object part and predict how to position the gripper. I also study how robots can sense contact reliably as tactile sensors wear over time.
 
 <div class="research-tags" aria-label="Research interests">
   <span>Multimodal Representation</span>
