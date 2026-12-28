@@ -36,7 +36,7 @@ My research investigates how robots can <strong>represent</strong>, <strong>perc
 <div class="availability"><span class="availability-dot"></span><strong>Open to research internships and collaborations.</strong></div>
 
 <div class="intro-actions">
-  <a class="intro-button intro-button--primary" href="https://lif314.github.io/resume/linfeili.pdf">Curriculum Vitae</a>
+  <a class="intro-button intro-button--primary" href="/resume/linfeili.pdf">Curriculum Vitae</a>
   <a class="intro-button" href="https://scholar.google.com/citations?user=V-ugTYUAAAAJ&hl=en">Google Scholar</a>
   <a class="intro-button" href="https://github.com/lif314">GitHub</a>
 </div>
@@ -79,17 +79,17 @@ My research investigates how robots can <strong>represent</strong>, <strong>perc
 # News
 <div id="news-container">
 <ul>
-<li><em>2026.12</em>: &nbsp;<a href="/projects/lifelongtouch/">LifelongTouch</a>, our work on tactile representations that remain consistent across sensors as they age, was accepted to ICLR 2027. <a href="https://github.com/lif314/LifelongTouch">[Code]</a></li>
-<li><em>2026.09</em>: &nbsp;<a href="/projects/unirap/">UniRAP</a>, our work on affordance reasoning and actionable perception, was accepted to NeurIPS 2026.</li>
+<li><em>2026.12</em>: &nbsp;<a href="/projects/lifelongtouch/">LifelongTouch</a> was accepted to ICLR 2027.</li>
+<li><em>2026.09</em>: &nbsp;<a href="/projects/unirap/">UniRAP</a> was accepted to NeurIPS 2026.</li>
 <li><em>2026.06</em>: &nbsp;Invited to serve on the Program Committee for AAAI 2027.</li>
-<li><em>2026.06</em>: &nbsp;Our paper on vision-language feature upsampling was accepted to ECCV 2026.</li>
+<li><em>2026.06</em>: &nbsp;<a href="/projects/raysup/">RaysUp</a> was accepted to ECCV 2026.</li>
 <li><em>2026.03</em>: &nbsp;Invited to serve as a reviewer for NeurIPS 2026.</li>
 <li><em>2026.02</em>: &nbsp;Invited to serve as a reviewer for ECCV 2026.</li>
-<li><em>2026.02</em>: &nbsp;Our paper on vision-language grounding and grasping was accepted to CVPR 2026.</li>
-<li><em>2025.11</em>: &nbsp;Our paper on efficient image representation was accepted to AAAI 2026.</li>
-<li><em>2024.12</em>: &nbsp;Our paper on continuous audio signal representation was accepted to AAAI 2025.</li>
-<li><em>2024.12</em>: &nbsp;Our paper on audio-visual navigation was accepted to AAAI 2025.</li>
-<li><em>2024.07</em>: &nbsp;Our paper on 3D semantic Gaussian splatting was accepted to ACM MM 2024.</li>
+<li><em>2026.02</em>: &nbsp;<a href="/projects/realvlg_r1/">RealVLG-R1</a> was accepted to CVPR 2026.</li>
+<li><em>2025.11</em>: &nbsp;<a href="https://smartsplat.github.io/SmartSplat-Website/">SmartSplat</a> was accepted to AAAI 2026.</li>
+<li><em>2024.12</em>: &nbsp;<a href="/projects/neaf/">Neural Amplitude Fields</a> was accepted to AAAI 2025.</li>
+<li><em>2024.12</em>: &nbsp;<a href="https://ojs.aaai.org/index.php/AAAI/article/view/33608">ENMuS3</a> was accepted to AAAI 2025.</li>
+<li><em>2024.07</em>: &nbsp;<a href="/projects/gs3lam/">GS3LAM</a> was accepted to ACM MM 2024.</li>
 </ul>
 <span id="news-toggle" role="button" tabindex="0" aria-expanded="false" onclick="toggleNews()">Show all news ↓</span>
 </div>
@@ -473,7 +473,20 @@ My research investigates how robots can <strong>represent</strong>, <strong>perc
   position: relative;
   width: 100%;
 }
+.paper-box-image .badge {
+  pointer-events: none;
+}
+.paper-box-image a {
+  display: block;
+  cursor: zoom-in;
+  border-radius: 9px;
+}
+.paper-box-image a:focus-visible {
+  outline: 3px solid var(--about-accent);
+  outline-offset: 3px;
+}
 .paper-box .paper-box-image img {
+  height: auto;
   display: block;
   width: 100%;
   max-width: none !important;
@@ -654,10 +667,10 @@ document.addEventListener('DOMContentLoaded', function () {
 </script>
 
 # Publications
-<p class="publications-note">Research threads are marked below to show how each project contributes to the trajectory from foundational representations to robot interaction.</p>
+<p class="publications-note">Select any image to enlarge it. Use the arrow keys to browse the gallery.</p>
 
 <!-- 9 -->
-<div class='paper-box' id="lifelongtouch"><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><a href="images/lifelongtouch_teaser.png"><img src="images/lifelongtouch_teaser.png" alt="LifelongTouch compares four tactile sensors under lighting drift, stains, and wear for object classification, pose estimation, force estimation, and surface reconstruction." width="500" height="300"></a></div></div>
+<div class='paper-box' id="lifelongtouch"><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><a href="images/lifelongtouch_teaser.png" aria-label="Enlarge LifelongTouch figure"><img src="images/lifelongtouch_teaser.png" alt="LifelongTouch — Tactile sensors under changes in lighting, stains and wear" width="500" height="300"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 [**LifelongTouch: Lifecycle-Invariant Tactile Representation**](https://openreview.net/pdf?id=cAafuwRHAN)
@@ -666,7 +679,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
 <div class="research-domain"><span class="domain-pill domain-pill--representation">Tactile Representation</span><span class="domain-pill domain-pill--perception">Embodied Perception</span></div>
 
-Lighting changes, stains, and wear can make the same contact look different over time. LifelongTouch pairs each contact image with a no-contact image from the same sensor in its current state to isolate the geometry of the contact.
+LifelongTouch compares each touch image with a no-contact reference from the same sensor to recover contact geometry as the sensor ages.
 
 [[webpage]](/projects/lifelongtouch/)
 [[code]](https://github.com/lif314/LifelongTouch)
@@ -683,7 +696,7 @@ Vision-based tactile sensors (VBTSs) provide rich contact information, yet their
 </div>
 
 <!-- 8 -->
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026</div><img src='images/UniRAP_NeurIPS_2026_framework.png' alt="sym" width="500" height="300"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026</div><a href="images/UniRAP_NeurIPS_2026_framework.png" aria-label="Enlarge UniRAP figure"><img src="images/UniRAP_NeurIPS_2026_framework.png" alt="UniRAP — Part segmentation and interaction pose prediction" width="500" height="300"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 [**UniRAP: Towards Unified Part-level Physical Affordance Reasoning and Actionable Perception**](https://arxiv.org/abs/2610.29768)
@@ -691,6 +704,8 @@ Vision-based tactile sensors (VBTSs) provide rich contact information, yet their
 **Linfei Li**, Ruining Hu, Lin Zhang, Zhong Wang, Fengyi Zhang, Ying Shen, Binqiang Wang, Xin Zhang
 
 <div class="research-domain"><span class="domain-pill domain-pill--action">Embodied Manipulation</span><span class="domain-pill domain-pill--perception">Embodied Perception</span></div>
+
+UniRAP uses a language instruction to identify which part of an object to interact with and predict the pose for that interaction.
 
 [[webpage]](/projects/unirap/)
 [[code]](https://github.com/lif314/UniRAP)
@@ -717,7 +732,7 @@ Vision-language perception has achieved impressive progress in aligning natural 
 
 
 <!-- 7 -->
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2026</div><img src='images/raysup_eccv2026.png' alt="sym" width="500" height="300"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2026</div><a href="images/raysup_eccv2026.png" aria-label="Enlarge RaysUp figure"><img src="images/raysup_eccv2026.png" alt="RaysUp — Ray-guided feature upsampling" width="500" height="300"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 [**RaysUp: Ultra-light Universal Feature Upsampling via Geometry-Aware Ray Representation**](https://arxiv.org/abs/2606.22749)
@@ -725,6 +740,8 @@ Vision-language perception has achieved impressive progress in aligning natural 
 Yuchuan Ding, **Linfei Li** (co-first author), Lin Zhang, Ying Shen
 
 <div class="research-domain"><span class="domain-pill domain-pill--representation">Multimodal Representation</span><span class="domain-pill domain-pill--perception">Embodied Perception</span></div>
+
+RaysUp uses camera ray geometry to reconstruct high-resolution feature maps from coarse vision model outputs.
 
 [[webpage]](https://lif314.github.io/projects/raysup/)
 [[code]](https://github.com/MAP-RaysUp/RaysUp)
@@ -751,7 +768,7 @@ As a co-first author, I proposed the core scientific question of this study and 
 </div>
 
 <!-- 6 -->
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2026</div><img src='images/cvpr26_realvlg_r1.png' alt="sym" width="500" height="300"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2026</div><a href="images/cvpr26_realvlg_r1.png" aria-label="Enlarge RealVLG-R1 figure"><img src="images/cvpr26_realvlg_r1.png" alt="RealVLG-R1 — Language-guided object localization and grasp prediction" width="500" height="300"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 [**RealVLG-R1: A Large-Scale Real-World Visual-Language Grounding Benchmark for Robotic Perception and Manipulation**](https://arxiv.org/abs/2603.14880)
@@ -759,6 +776,8 @@ As a co-first author, I proposed the core scientific question of this study and 
 **Linfei Li**, Lin Zhang, Ying Shen
 
 <div class="research-domain"><span class="domain-pill domain-pill--action">Embodied Manipulation</span><span class="domain-pill domain-pill--perception">Embodied Perception</span></div>
+
+RealVLG-R1 learns from real-world grasp examples to locate an object described in words and predict where and how to grasp it.
 
 [[webpage]](https://lif314.github.io/projects/realvlg_r1)
 [[code]](https://github.com/lif314/RealVLG-R1)
@@ -781,7 +800,7 @@ Visual-language grounding aims to establish semantic correspondences between nat
 </div>
 
 <!-- 5 -->
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src='images/arxiv25_inrbench.png' alt="sym" width="500" height="300"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><a href="images/arxiv25_inrbench.png" aria-label="Enlarge INR-Bench figure"><img src="images/arxiv25_inrbench.png" alt="INR-Bench — Benchmark of implicit neural representations" width="500" height="300"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 [**INR-Bench: A Unified Benchmark for Implicit Neural Representations in Multi-Domain Regression and Reconstruction**](https://arxiv.org/abs/2510.10188)
@@ -789,6 +808,8 @@ Visual-language grounding aims to establish semantic correspondences between nat
 **Linfei Li**, Fengyi Zhang, Zhong Wang, Lin Zhang, Ying Shen
 
 <div class="research-domain"><span class="domain-pill domain-pill--representation">Multimodal Representation</span></div>
+
+INR-Bench compares 78 neural network variants across nine tasks to test how well they represent and reconstruct different types of signals.
 
 [[code]](https://github.com/lif314/INR-Bench)
 [[arXiv]](https://arxiv.org/abs/2510.10188)
@@ -811,7 +832,7 @@ Implicit Neural Representations (INRs) have gained success in various signal pro
 
 
 <!-- 4 -->
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2026</div><img src='images/aaai26_smartsplat.gif' alt="sym" width="500" height="300"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2026</div><a href="images/aaai26_smartsplat.gif" aria-label="Enlarge SmartSplat figure"><img src="images/aaai26_smartsplat.gif" alt="SmartSplat — Animated image compression comparison" width="500" height="300"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 [**SmartSplat: Feature-Smart Gaussians for Scalable Compression of Ultra-High-Resolution Images**](https://ojs.aaai.org/index.php/AAAI/article/view/37558)
@@ -819,6 +840,8 @@ Implicit Neural Representations (INRs) have gained success in various signal pro
 **Linfei Li**, Lin Zhang, Zhong Wang, Ying Shen
 
 <div class="research-domain"><span class="domain-pill domain-pill--representation">Multimodal Representation</span></div>
+
+SmartSplat uses image gradients and color variation to place 2D Gaussians where they best preserve detail in compressed ultra-high-resolution images.
 
 [[webpage]](https://smartsplat.github.io/SmartSplat-Website/)
 [[code]](https://github.com/lif314/SmartSplat)
@@ -845,7 +868,7 @@ Recent advances in generative AI have accelerated the production of ultra-high-r
 
 
 <!-- 3 -->
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2025</div><img src='images/aaai2025_nerf.png' alt="sym" width="500" height="300"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2025</div><a href="images/aaai2025_nerf.png" aria-label="Enlarge Neural Amplitude Fields figure"><img src="images/aaai2025_nerf.png" alt="Neural Amplitude Fields — Audio waveform representation with Fourier-ASR" width="500" height="300"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 [**Representing Sounds as Neural Amplitude Fields: A Benchmark of Coordinate-MLPs and a Fourier Kolmogorov-Arnold Framework**](https://ojs.aaai.org/index.php/AAAI/article/view/34624)
@@ -853,6 +876,8 @@ Recent advances in generative AI have accelerated the production of ultra-high-r
 **Linfei Li**, Lin Zhang, Zhong Wang, Fengyi Zhang, Zelin Li, Ying Shen
 
 <div class="research-domain"><span class="domain-pill domain-pill--representation">Multimodal Representation</span></div>
+
+Fourier-ASR learns a continuous audio waveform from time coordinates using Fourier functions and a training strategy that adapts to signal frequency.
 
 [[webpage]](https://lif314.github.io/projects/neaf/)
 [[code]](https://github.com/lif314/Fourier-ASR)
@@ -879,7 +904,7 @@ Although Coordinate-MLP-based implicit neural representations have excelled in r
 
 
 <!-- 2 -->
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2025</div><img src='images/aaai2025_audio_nav.png' alt="sym" width="500" height="300"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2025</div><a href="images/aaai2025_audio_nav.png" aria-label="Enlarge ENMuS3 figure"><img src="images/aaai2025_audio_nav.png" alt="ENMuS3 — Navigation among multiple sound sources" width="500" height="300"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 [**Towards Audio-Visual Navigation in Noisy Environments: A Large-Scale Benchmark Dataset and an Architecture Considering Multiple Sound-Sources**](https://ojs.aaai.org/index.php/AAAI/article/view/33608)
@@ -887,6 +912,8 @@ Although Coordinate-MLP-based implicit neural representations have excelled in r
 Zhanbo Shi, Lin Zhang, **Linfei Li**, Ying Shen
 
 <div class="research-domain"><span class="domain-pill domain-pill--perception">Embodied Perception</span></div>
+
+ENMuS3 combines sound cues with visual memory to help a robot navigate toward a target sound while other sources compete for attention.
 
 [[code]](https://github.com/ZhanboShiAI/ENMuS)
 [[pdf]](https://ojs.aaai.org/index.php/AAAI/article/view/33608)
@@ -912,7 +939,7 @@ Audio-visual navigation has received considerable attention in recent years. How
 </div>
 
 <!-- 1 -->
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ACM MM 2024</div><img src='images/mm2024_gs3lam.png' alt="sym" width="500" height="300"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ACM MM 2024</div><a href="images/mm2024_gs3lam.png" aria-label="Enlarge GS3LAM figure"><img src="images/mm2024_gs3lam.png" alt="GS3LAM — Camera tracking and 3D semantic mapping" width="500" height="300"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 [**GS3LAM: Gaussian Semantic Splatting SLAM**](https://dl.acm.org/doi/abs/10.1145/3664647.3680739)
@@ -920,6 +947,8 @@ Audio-visual navigation has received considerable attention in recent years. How
 **Linfei Li**, Lin Zhang, Zhong Wang, Ying Shen
 
 <div class="research-domain"><span class="domain-pill domain-pill--representation">Multimodal Representation</span><span class="domain-pill domain-pill--perception">Embodied Perception</span></div>
+
+GS3LAM tracks camera motion and builds a 3D map of labeled objects from color and depth images using Gaussian splatting.
 
 [[webpage]](https://lif314.github.io/projects/gs3lam/)
 [[pdf]](https://dl.acm.org/doi/abs/10.1145/3664647.3680739)
