@@ -1,0 +1,38 @@
+.publication-title { text-wrap: balance; }
+.publication-title .gradient-text { display: inline-block; padding-bottom: .12em; }
+.paper-figure .image-button img { border: none; }
+.comparison { max-width: 820px; margin: auto; }
+.choices:not([hidden]) { display: flex; justify-content: center; gap: 1.5%; margin: .75rem auto 1rem; }
+.choices button { width: 14%; max-width: 75px; padding: 3px; border: 2px solid transparent; border-radius: 12px; background: white; cursor: pointer; }
+.choices button:hover { border-color: var(--blue); }
+.choices button[aria-pressed="true"] { border-color: var(--coral); }
+.choices img { border-radius: 7px; }
+.comparison table { table-layout: fixed; width: 100%; font-size: clamp(.68rem, 2.6vw, 1rem); }
+.comparison th, .comparison td { text-align: center; vertical-align: middle; padding: .4em; }
+.comparison th:first-child { width: 13%; }
+.comparison td img { height: auto; }
+.table-scroll, .finding, #results h3 { max-width: 780px; margin: 1.25rem auto; }
+.result-table { min-width: 0; }
+.result-table strong { color: #a41e41; }
+.finding { color: var(--muted); line-height: 1.75; }
+#results h3 { margin-top: 3.5rem; }
+.lightbox { padding: 0; }
+@media (max-width: 600px) {
+  .result-table th, .result-table td { white-space: normal; padding: .6em .3em; font-size: .77rem; }
+  .comparison th, .comparison td { padding: .22em; }
+  .comparison th:first-child { width: 15%; }
+  .bibtex-wrap pre { padding: 4rem 1rem 1.5rem; }
+}
+
+#gallery h3 { margin: 3rem 0 1.25rem; }
+.gallery-row, .gallery-stack { display: grid; align-items: start; gap: 1.25rem; }
+.gallery-row.sensors { grid-template-columns: 1.12fr 1fr; }
+.gallery-row.predictions { grid-template-columns: 1fr 1.58fr; }
+.gallery-row.features { grid-template-columns: 1fr 1.28fr; }
+.gallery-row a { display: block; cursor: zoom-in; }
+.gallery-row img { height: auto; border-radius: 0; }
+.gallery-row figcaption { text-align: left; line-height: 1.55; }
+.gallery-row strong { display: block; color: var(--ink); font-size: 1.03rem; }
+@media (max-width: 768px) {
+  #gallery .gallery-row { grid-template-columns: 1fr; }
+}

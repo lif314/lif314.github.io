@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="description" content="LifelongTouch: Lifecycle-Invariant Tactile Representation">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <title>LifelongTouch: Lifecycle-Invariant Tactile Representation</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../unirap/static/css/bulma.min.css">
+  <link rel="stylesheet" href="../unirap/static/css/fontawesome.all.min.css">
+  <link rel="stylesheet" href="../unirap/static/css/index.css">
+  <script defer src="../unirap/static/js/fontawesome.all.min.js"></script>
+  <script defer src="../unirap/static/js/index.js"></script>
+  <link rel="stylesheet" href="./static/index.css">
+  <link rel="icon" href="../shared/favicon.svg">
+  <script defer src="./static/examples.js"></script>
+</head>
+<body>
+  <nav class="navbar is-fixed-top project-nav" role="navigation" aria-label="main navigation">
+    <div class="container is-max-desktop">
+      <div class="navbar-brand">
+        <a class="navbar-item brand-mark" href="#top" aria-label="LifelongTouch home"><span>L</span> LifelongTouch</a>
+        <button class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="project-menu">
+          <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+        </button>
+      </div>
+      <div id="project-menu" class="navbar-menu">
+        <div class="navbar-end">
+          <a class="navbar-item home-link" href="https://lif314.github.io/" aria-label="Linfei Li homepage" title="Homepage">
+            <span class="icon"><i class="fas fa-home"></i></span>
+          </a>
+          <div class="navbar-item has-dropdown is-hoverable research-menu">
+            <button class="navbar-link research-toggle" type="button" aria-expanded="false">More Research</button>
+            <div class="navbar-dropdown">
+              <a class="navbar-item" href="https://lif314.github.io/projects/unirap/">UniRAP(NeurIPS'26)</a>
+              <a class="navbar-item" href="https://lif314.github.io/projects/raysup/">RaysUp(ECCV'26)</a>
+              <a class="navbar-item" href="https://lif314.github.io/projects/realvlg_r1/">RealVLG-R1(CVPR'26)</a>
+              <a class="navbar-item" href="https://smartsplat.github.io/SmartSplat-Website/">SmartSplat(AAAI'26)</a>
+              <a class="navbar-item" href="https://lif314.github.io/projects/neaf/">NeAF(AAAI'25)</a>
+              <a class="navbar-item" href="https://lif314.github.io/projects/gs3lam/">GS3LAM(MM'24)</a>
+            </div>
+          </div>
+          <a class="navbar-item" href="#overview">Overview</a>
+          <a class="navbar-item" href="#examples">Examples</a>
+          <a class="navbar-item" href="#method">Method</a>
+          <a class="navbar-item" href="#data">Data</a>
+          <a class="navbar-item" href="#results">Results</a>
+          <a class="navbar-item" href="#gallery">Gallery</a>
+          <a class="navbar-item" href="#bibtex">BibTeX</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main id="top">
+    <section class="hero paper-hero">
+      <div class="hero-body">
+        <div class="container is-max-desktop has-text-centered">
+          <h1 class="title publication-title"><span class="gradient-text">LifelongTouch</span><br>Lifecycle-Invariant Tactile Representation</h1>
+          <p class="hero-summary">How can a tactile sensor recognize the same contact as its lighting shifts, its surface picks up stains and its gel wears down?</p>
+          <div class="publication-authors">
+            <span class="author-block"><a href="https://lif314.github.io/">Linfei Li</a><sup>1</sup></span>
+            <span class="author-block"><a href="https://scholar.google.com/citations?user=8VOk_S4AAAAJ&amp;hl=en">Lin Zhang</a><sup>1,2</sup></span>
+            <span class="author-block">Zhong Wang<sup>1</sup></span>
+            <span class="author-block">Tianjun Zhang<sup>3</sup></span>
+            <span class="author-block">Ying Shen<sup>1</sup></span>
+          </div>
+          <div class="affiliations">
+            <p><sup>1</sup>Tongji University &nbsp; <sup>2</sup>Inspur Smart City Technology Co., Ltd. &nbsp; <sup>3</sup>Shanghai Jiao Tong University</p>
+          </div>
+          <p class="publication-venue">ICLR 2027</p>
+          <div class="publication-links">
+            <a href="https://openreview.net/pdf?id=cAafuwRHAN" class="button is-rounded is-dark"><span class="icon"><i class="fas fa-file-pdf"></i></span><span>Paper</span></a>
+            <a href="https://openreview.net/forum?id=cAafuwRHAN" class="button is-rounded is-dark"><span class="icon"><i class="fas fa-file-alt"></i></span><span>OpenReview</span></a>
+            <a href="https://github.com/lif314/LifelongTouch" class="button is-rounded is-dark"><span class="icon"><i class="fab fa-github"></i></span><span>Code</span></a>
+            <a href="#examples" class="button is-rounded is-dark"><span class="icon"><i class="fas fa-images"></i></span><span>Examples</span></a>
+            <a href="#bibtex" class="button is-rounded is-dark"><span class="icon"><i class="fas fa-quote-right"></i></span><span>BibTeX</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="overview" class="teaser-section">
+      <div class="container is-max-desktop">
+        <figure class="paper-figure">
+          <button class="image-button" data-lightbox="./static/images/Teaser.webp" aria-label="Enlarge Four tactile sensors under light drift, stains, wear and mixed degradation">
+            <img fetchpriority="high" src="./static/images/Teaser.webp" alt="Four tactile sensors under light drift, stains, wear and mixed degradation">
+          </button>
+          <figcaption>LifelongTouch pairs a contact image with a no-contact reference from the same sensor in its current state. The reference helps the model separate changes in the sensor from the shape of the object.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="examples" class="section section-tinted">
+      <div class="container is-max-desktop">
+        <div class="section-heading has-text-centered">
+          <span class="eyebrow">LifetimeSITR</span>
+          <h2 class="title is-2">One contact, two sensor states</h2>
+          <p class="section-lead">Choose a contact and compare the rows. We applied simulated lighting drift, stains and wear to both input images in the second row. The last column shows the predicted orientation of the surface at each pixel.</p>
+        </div>
+        <div class="paper-figure comparison">
+          <div class="choices" role="group" aria-label="Choose a contact" hidden>
+            <button aria-pressed="true" aria-label="Contact 1"><img src="./static/images/0-0-contact.png" alt=""></button>
+            <button aria-pressed="false" aria-label="Contact 2"><img src="./static/images/1-0-contact.png" alt=""></button>
+            <button aria-pressed="false" aria-label="Contact 3"><img src="./static/images/2-0-contact.png" alt=""></button>
+            <button aria-pressed="false" aria-label="Contact 4"><img src="./static/images/3-0-contact.png" alt=""></button>
+            <button aria-pressed="false" aria-label="Contact 5"><img src="./static/images/4-0-contact.png" alt=""></button>
+            <button aria-pressed="false" aria-label="Contact 6"><img src="./static/images/5-0-contact.png" alt=""></button>
+          </div>
+          <table aria-label="Contact 1 in new and mixed conditions">
+            <thead><tr><th>State</th><th>Reference</th><th>Contact</th><th>Normals</th></tr></thead>
+            <tbody>
+              <tr>
+                <th scope="row">New</th>
+                <td><img width="224" height="224" src="./static/images/0-0-reference.png" alt="New state, no contact"></td>
+                <td><img width="224" height="224" src="./static/images/0-0-contact.png" alt="New state, contact image"></td>
+                <td><img width="224" height="224" src="./static/images/0-0-normal_rgb.png" alt="New state, predicted surface normals"></td>
+              </tr>
+              <tr>
+                <th scope="row">Mixed</th>
+                <td><img width="224" height="224" src="./static/images/0-1-reference.png" alt="Mixed state, no contact"></td>
+                <td><img width="224" height="224" src="./static/images/0-1-contact.png" alt="Mixed state, contact image"></td>
+                <td><img width="224" height="224" src="./static/images/0-1-normal_rgb.png" alt="Mixed state, predicted surface normals"></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="method" class="section">
+      <div class="container is-max-desktop">
+        <div class="section-heading has-text-centered">
+          <span class="eyebrow">Method</span>
+          <h2 class="title is-2">Learning contact geometry</h2>
+          <p class="section-lead">Two encoders share weights. One sees the contact and the other sees the sensor at rest. Cross-attention and normalization use the reference to account for the current sensor state.</p>
+        </div>
+        <figure class="paper-figure">
+          <button class="image-button" data-lightbox="./static/images/Framework.webp" aria-label="Enlarge LifelongTouch encoders, fusion module and training objectives">
+            <img loading="lazy" src="./static/images/Framework.webp" alt="LifelongTouch encoders, fusion module and training objectives">
+          </button>
+          <figcaption>During training, the model predicts depth and surface normals. An alignment loss brings representations of the same contact closer together across sensor designs and lifecycle states.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="data" class="section section-tinted">
+      <div class="container is-max-desktop">
+        <div class="section-heading has-text-centered">
+          <span class="eyebrow">Training data</span>
+          <h2 class="title is-2">Rendering the same touch across sensors</h2>
+          <p class="section-lead">The simulator holds the physical contact fixed while varying the sensor design and the severity of degradation. This gives the model paired examples with known geometry.</p>
+        </div>
+        <figure class="paper-figure">
+          <button class="image-button" data-lightbox="./static/images/Data_engine_3.webp" aria-label="Enlarge Simulation pipeline for aligned tactile observations">
+            <img loading="lazy" src="./static/images/Data_engine_3.webp" alt="Simulation pipeline for aligned tactile observations">
+          </button>
+          <figcaption>Each simulated contact comes with a no-contact image, a contact image, a depth map and a surface-normal map.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="results" class="section">
+      <div class="container is-max-desktop">
+        <div class="section-heading has-text-centered">
+          <span class="eyebrow">Results</span>
+          <h2 class="title is-2">Transfer to aging sensors</h2>
+          <p class="section-lead">On LifetimeSITR, we trained task heads on one new sensor and tested them on other sensors without adaptation. The averages below cover light drift, wear, stains and mixed degradation.</p>
+        </div>
+        <div class="table-scroll">
+          <table class="result-table">
+            <thead><tr><th>LifetimeSITR · Inter-sensor</th><th>SITR</th><th>LifelongTouch</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Classification accuracy ↑</th><td>55.12%</td><td><strong>55.97%</strong></td></tr>
+              <tr><th scope="row">Pose RMSE ↓</th><td><strong>0.9068 mm</strong></td><td>0.9513 mm</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="finding">Under lighting drift, recognition accuracy rose from 51.06% with SITR to 57.28% with LifelongTouch. Across all four aged conditions, SITR had the lower average pose error.</p>
+
+        <h3 class="title is-4">Force estimation with real gel aging</h3>
+        <p class="finding">LifetimeFEATS tests the same held-out sensor with new and physically aged gels. With the aged gel, LifelongTouch reduced the error in both the dense force field and the total force compared with SITR.</p>
+        <div class="table-scroll">
+          <table class="result-table">
+            <thead><tr><th>LifetimeFEATS · US-Aged</th><th>SITR</th><th>LifelongTouch</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Force field RMSE ↓</th><td>0.01174 N</td><td><strong>0.00879 N</strong></td></tr>
+              <tr><th scope="row">Total force MAE ↓</th><td>0.873 N</td><td><strong>0.778 N</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 class="title is-4">Zero-shot surface reconstruction</h3>
+        <figure class="paper-figure">
+          <button class="image-button" data-lightbox="./static/images/SurfaceReconstruction.webp" aria-label="Enlarge Contact images, predicted normals and reconstructed surfaces for five sensors">
+            <img loading="lazy" src="./static/images/SurfaceReconstruction.webp" alt="Contact images, predicted normals and reconstructed surfaces for five sensors">
+          </button>
+          <figcaption>We integrate the predicted surface normals into a height field. The reconstructions show fine details such as the mesh pattern captured by the GelSight Wedge.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="gallery">
+      <div class="container is-max-desktop">
+        <div class="section-heading has-text-centered">
+          <span class="eyebrow">Visual gallery</span>
+          <h2 class="title is-2">What changes as sensors age?</h2>
+          <p class="section-lead">Follow a contact from the sensor image to the predicted geometry and force, then compare how four encoders represent it. Select any figure to open it at full resolution.</p>
+        </div>
+
+        <h3 class="title is-4">Sensor observations and ground truth</h3>
+        <div class="gallery-row sensors">
+          <figure class="paper-figure">
+            <a href="./static/images/lifelongtouch_samples.webp" target="_blank" rel="noopener" aria-label="Open full-size image of Simulated contacts in a new tab">
+              <img loading="lazy" decoding="async" width="1636" height="3196" src="./static/images/lifelongtouch_samples.webp" alt="Six simulated tactile frames per row with depth and normal maps">
+            </a>
+            <figcaption><strong>Simulated contacts</strong> Read each row from left to right. The simulator renders six states of a contact alongside the depth and surface normals used for training.</figcaption>
+          </figure>
+          <div class="gallery-stack">
+          <figure class="paper-figure">
+            <a href="./static/images/LifetimeSITR.webp" target="_blank" rel="noopener" aria-label="Open full-size image of LifetimeSITR in a new tab">
+              <img loading="lazy" decoding="async" width="3167" height="3034" src="./static/images/LifetimeSITR.webp" alt="Seven sensors with no contact, new contact and four simulated degradation conditions">
+            </a>
+            <figcaption><strong>LifetimeSITR</strong> Each row keeps the contact fixed. Compare the new image with the changes caused by lighting drift, wear, stains and all three together.</figcaption>
+          </figure>
+          <figure class="paper-figure">
+            <a href="./static/images/LifetimeFEATS.webp" target="_blank" rel="noopener" aria-label="Open full-size image of LifetimeFEATS in a new tab">
+              <img loading="lazy" decoding="async" width="3128" height="3169" src="./static/images/LifetimeFEATS.webp" alt="Contact images and measured force distributions for four transfer settings">
+            </a>
+            <figcaption><strong>LifetimeFEATS</strong> The three force components show how load spreads across the gel. Compare US-New and US-Aged to see measurements from the same held-out sensor with different gels.</figcaption>
+          </figure>
+          </div>
+        </div>
+
+        <h3 class="title is-4">Surface geometry and force predictions</h3>
+        <div class="gallery-row predictions">
+          <figure class="paper-figure">
+            <a href="./static/images/Normal_Examples.webp" target="_blank" rel="noopener" aria-label="Open full-size image of Surface normals in a new tab">
+              <img loading="lazy" decoding="async" width="1370" height="3151" src="./static/images/Normal_Examples.webp" alt="Reference and contact images next to predicted surface normals and tilt angles">
+            </a>
+            <figcaption><strong>Surface normals</strong> The normal map encodes local orientation in color. The tilt map on the right highlights steep edges around each indentation.</figcaption>
+          </figure>
+          <figure class="paper-figure">
+            <a href="./static/images/FEATS_Force_Example.webp" target="_blank" rel="noopener" aria-label="Open full-size image of Force along the z-axis in a new tab">
+              <img loading="lazy" decoding="async" width="2196" height="3168" src="./static/images/FEATS_Force_Example.webp" alt="Tactile input, measured and predicted force per grid cell, and absolute error">
+            </a>
+            <figcaption><strong>Force along the z-axis</strong> Compare the measured and predicted force maps in the middle columns. The rightmost column shows where the prediction misses the contact boundary.</figcaption>
+          </figure>
+        </div>
+
+        <h3 class="title is-4">What the encoders learn</h3>
+        <div class="gallery-row features">
+          <figure class="paper-figure">
+            <a href="./static/images/Encoder_Features_PCA.webp" target="_blank" rel="noopener" aria-label="Open full-size image of Spatial features in a new tab">
+              <img loading="lazy" decoding="async" width="2378" height="3184" src="./static/images/Encoder_Features_PCA.webp" alt="PCA maps for LifelongTouch, T3, Sparsh and SITR alongside tactile inputs">
+            </a>
+            <figcaption><strong>Spatial features</strong> Each color map projects patch features onto three principal components. In the ring example, the LifelongTouch features trace the circular contact even as the background changes.</figcaption>
+          </figure>
+          <div class="gallery-stack">
+          <figure class="paper-figure">
+            <a href="./static/images/retrieval_mixed_s0.webp" target="_blank" rel="noopener" aria-label="Open full-size image of Nearest neighbors in a new tab">
+              <img loading="lazy" decoding="async" width="3166" height="1984" src="./static/images/retrieval_mixed_s0.webp" alt="One query and five retrieved contacts per encoder under mixed degradation">
+            </a>
+            <figcaption><strong>Nearest neighbors</strong> Each encoder ranks contacts by cosine similarity. Green borders mark the same object class as the query. For this query, all five LifelongTouch matches belong to class C0.</figcaption>
+          </figure>
+          <figure class="paper-figure">
+            <a href="./static/images/TSNE_Class.webp" target="_blank" rel="noopener" aria-label="Open full-size image of Object classes in a new tab">
+              <img loading="lazy" decoding="async" width="3187" height="716" src="./static/images/TSNE_Class.webp" alt="Four t-SNE plots of LifetimeSITR features colored by object class">
+            </a>
+            <figcaption><strong>Object classes</strong> Each point represents one contact. The tighter groups of like-colored points in the LifelongTouch plot show how contacts from the same class cluster across sensor states.</figcaption>
+          </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="bibtex">
+      <div class="container is-max-desktop">
+        <div class="section-heading">
+          <span class="eyebrow">Citation</span>
+          <h2 class="title is-2">BibTeX</h2>
+        </div>
+        <div class="bibtex-wrap">
+          <button class="copy-button" aria-label="Copy BibTeX"><i class="far fa-copy"></i> Copy</button>
+          <pre><code>@inproceedings{li2027lifelongtouch,
+  title     = {{LifelongTouch}: Lifecycle-Invariant Tactile Representation},
+  author    = {Li, Linfei and Zhang, Lin and Wang, Zhong and Zhang, Tianjun and Shen, Ying},
+  booktitle = {International Conference on Learning Representations},
+  year      = {2027},
+  url       = {https://openreview.net/forum?id=cAafuwRHAN}
+}</code></pre>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer project-footer">
+    <div class="container is-max-desktop has-text-centered">
+      <p>LifelongTouch &middot; ICLR 2027</p>
+      <p class="footer-note">Website adapted from the <a href="https://github.com/nerfies/nerfies.github.io">Nerfies</a> academic project page template.</p>
+    </div>
+  </footer>
+
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Expanded figure" hidden>
+    <button class="lightbox-close" aria-label="Close figure">&times;</button>
+    <img alt="Expanded research figure">
+  </div>
+</body>
+</html>
