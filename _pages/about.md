@@ -41,6 +41,28 @@ My research in <strong>Physical AI</strong> investigates how robots can <strong>
 </div>
 </div>
 
+<section class="technical-expertise" aria-labelledby="expertise-title">
+  <h2 class="section-eyebrow" id="expertise-title">Technical Expertise</h2>
+  <dl>
+    <div>
+      <dt>MLLM Post-Training</dt>
+      <dd>I build multimodal datasets and use supervised fine-tuning (SFT) and LoRA to adapt Qwen2.5-VL for object localization and grasp prediction.</dd>
+    </div>
+    <div>
+      <dt>Reinforcement Learning</dt>
+      <dd>I design verifiable rewards based on region overlap and contact-point error, then compare GRPO and GSPO with supervised baselines on unseen objects.</dd>
+    </div>
+    <div>
+      <dt>3D Spatial Perception</dt>
+      <dd>I use semantic SLAM to build dense 3D maps and combine multi-view reconstruction with depth completion to locate objects and estimate 6-DoF interaction poses.</dd>
+    </div>
+    <div>
+      <dt>Robotics &amp; Hardware</dt>
+      <dd>I design force-feedback grippers, synchronize cameras with tactile and inertial sensors, and test manipulation on the Franka FR3 and Unitree G1.</dd>
+    </div>
+  </dl>
+</section>
+
 <section class="research-trajectory" aria-labelledby="research-trajectory-title">
   <div class="section-heading">
     <span class="section-eyebrow">RESEARCH TRAJECTORY</span>
@@ -196,6 +218,32 @@ My research in <strong>Physical AI</strong> investigates how robots can <strong>
   border-color: var(--about-accent);
   color: #fff !important;
   background: var(--about-accent);
+}
+
+.technical-expertise {
+  margin-bottom: 2.4rem;
+}
+.technical-expertise .section-eyebrow {
+  margin: 0 0 0.8rem;
+  text-transform: uppercase;
+}
+.technical-expertise dl {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem 1.6rem;
+  margin: 0;
+}
+.technical-expertise dt {
+  padding-top: 0.7rem;
+  border-top: 1px solid var(--about-line);
+  color: var(--about-ink);
+  font-weight: 700;
+}
+.technical-expertise dd {
+  margin: 0.3rem 0 0;
+  color: #344056;
+  font-size: 0.91rem;
+  line-height: 1.55;
 }
 
 .research-trajectory {
@@ -586,6 +634,7 @@ My research in <strong>Physical AI</strong> investigates how robots can <strong>
     gap: 1rem;
     padding: 1rem !important;
   }
+  .technical-expertise dl,
   .trajectory-grid {
     grid-template-columns: 1fr;
   }
