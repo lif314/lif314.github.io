@@ -36,8 +36,6 @@ My research in <strong>Physical AI</strong> investigates how robots can <strong>
 <div class="availability"><span class="availability-dot"></span><strong>Open to research internships and collaborations.</strong></div>
 
 <div class="intro-actions">
-  <a class="intro-button intro-button--primary" href="/resume/linfeili.pdf" hreflang="en">CV (English)</a>
-  <a class="intro-button intro-button--primary" href="/resume/linfeili-zh.pdf" hreflang="zh-CN" lang="zh-CN">中文简历</a>
   <a class="intro-button" href="https://scholar.google.com/citations?user=V-ugTYUAAAAJ&hl=en">Google Scholar</a>
   <a class="intro-button" href="https://github.com/lif314">GitHub</a>
 </div>
