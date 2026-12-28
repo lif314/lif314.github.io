@@ -36,7 +36,8 @@ My research investigates how robots can <strong>represent</strong>, <strong>perc
 <div class="availability"><span class="availability-dot"></span><strong>Open to research internships and collaborations.</strong></div>
 
 <div class="intro-actions">
-  <a class="intro-button intro-button--primary" href="/resume/linfeili.pdf">Curriculum Vitae</a>
+  <a class="intro-button intro-button--primary" href="/resume/linfeili.pdf" hreflang="en">CV (English)</a>
+  <a class="intro-button intro-button--primary" href="/resume/linfeili-zh.pdf" hreflang="zh-CN" lang="zh-CN">中文简历</a>
   <a class="intro-button" href="https://scholar.google.com/citations?user=V-ugTYUAAAAJ&hl=en">Google Scholar</a>
   <a class="intro-button" href="https://github.com/lif314">GitHub</a>
 </div>
@@ -601,6 +602,27 @@ My research investigates how robots can <strong>represent</strong>, <strong>perc
   }
 }
 
+/* Keep all three columns of the animated comparison legible. */
+.paper-box--wide {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+}
+.paper-box--wide .paper-box-image {
+  max-width: none !important;
+}
+.paper-box--wide .badge {
+  position: static;
+  display: inline-block;
+  margin: 0 0 0.8rem !important;
+}
+.paper-box--wide .paper-box-image img {
+  aspect-ratio: auto;
+}
+img.mfp-img[src$="aaai26_smartsplat.gif"] {
+  width: min(90vw, 1280px);
+  object-fit: contain;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .paper-box,
   .intro-button {
@@ -832,7 +854,15 @@ Implicit Neural Representations (INRs) have gained success in various signal pro
 
 
 <!-- 4 -->
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2026</div><a href="images/aaai26_smartsplat.gif" aria-label="Enlarge SmartSplat figure"><img src="images/aaai26_smartsplat.gif" alt="SmartSplat — Animated image compression comparison" width="500" height="300"></a></div></div>
+<div class="paper-box paper-box--wide">
+<div class="paper-box-image">
+  <div>
+    <div class="badge">AAAI 2026</div>
+    <a href="images/aaai26_smartsplat.gif" aria-label="Enlarge SmartSplat animation">
+      <img src="images/aaai26_smartsplat.gif" alt="Reconstruction quality and time for 3DGS, GaussianImage and SmartSplat over successive iterations" width="800" height="213">
+    </a>
+  </div>
+</div>
 <div class='paper-box-text' markdown="1">
 
 [**SmartSplat: Feature-Smart Gaussians for Scalable Compression of Ultra-High-Resolution Images**](https://ojs.aaai.org/index.php/AAAI/article/view/37558)
