@@ -602,22 +602,6 @@ My research investigates how robots can <strong>represent</strong>, <strong>perc
   }
 }
 
-/* Keep all three columns of the animated comparison legible. */
-.paper-box--wide {
-  grid-template-columns: minmax(0, 1fr);
-  gap: 1rem;
-}
-.paper-box--wide .paper-box-image {
-  max-width: none !important;
-}
-.paper-box--wide .badge {
-  position: static;
-  display: inline-block;
-  margin: 0 0 0.8rem !important;
-}
-.paper-box--wide .paper-box-image img {
-  aspect-ratio: auto;
-}
 img.mfp-img[src$="aaai26_smartsplat.gif"] {
   width: min(90vw, 1280px);
   object-fit: contain;
@@ -854,7 +838,7 @@ Implicit Neural Representations (INRs) have gained success in various signal pro
 
 
 <!-- 4 -->
-<div class="paper-box paper-box--wide">
+<div class="paper-box">
 <div class="paper-box-image">
   <div>
     <div class="badge">AAAI 2026</div>
