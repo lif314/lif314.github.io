@@ -18,14 +18,14 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 
 <div class="intro-card" markdown="1">
-<div class="intro-kicker">EMBODIED AI &nbsp;&middot;&nbsp; ROBOT LEARNING &nbsp;&middot;&nbsp; MULTIMODAL PERCEPTION</div>
-<div class="intro-title">Helping robots follow instructions through vision and touch.</div>
+<div class="intro-kicker">PHYSICAL AI &nbsp;&middot;&nbsp; EMBODIED PERCEPTION &nbsp;&middot;&nbsp; ROBOT LEARNING</div>
+<div class="intro-title">Building multimodal intelligence for robots in the physical world.</div>
 
 <!-- PhD -->
-I am a fourth-year PhD student in Computer Science and Technology in the [MAP-Group](https://cslinzhang.github.io/home/) at [Tongji University](https://en.tongji.edu.cn/p/#/), advised by Prof. [Lin Zhang](https://scholar.google.com/citations?user=8VOk_S4AAAAJ&hl=en) and Prof. [Ying Shen](https://scholar.google.com/citations?user=A0N_mS0AAAAJ&hl=en). I earned my bachelor's degree in Software Engineering from Tongji in 2023.
+I am a fourth-year PhD student in Computer Science and Technology at [Tongji University](https://en.tongji.edu.cn/p/#/). I work in the [MAP-Group](https://cslinzhang.github.io/home/), advised by Prof. [Lin Zhang](https://scholar.google.com/citations?user=8VOk_S4AAAAJ&hl=en) and Prof. [Ying Shen](https://scholar.google.com/citations?user=A0N_mS0AAAAJ&hl=en). I earned my bachelor's degree in Software Engineering from Tongji in 2023.
 
 <!-- research interest -->
-I study how robots decide <strong>where and how to grasp an object</strong> from a spoken or written instruction. I develop vision-language models that identify the relevant object part and predict how to position the gripper. I also study how robots can sense contact reliably as tactile sensors wear over time.
+My research in <strong>Physical AI</strong> investigates how robots can <strong>represent</strong>, <strong>perceive</strong>, and <strong>act in</strong> the physical world. I develop continuous representations of visual, auditory, and tactile signals and study how robots integrate these signals to understand the geometry and semantics of 3D scenes. For language-guided manipulation, I investigate how robots can ground human intent in the physical properties of objects, from identifying functional parts to predicting contact points and interaction poses.
 
 <div class="research-tags" aria-label="Research interests">
   <span>Multimodal Representation</span>
