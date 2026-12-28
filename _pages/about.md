@@ -46,19 +46,37 @@ My research in <strong>Physical AI</strong> investigates how robots can <strong>
   <dl>
     <div>
       <dt>MLLM Post-Training</dt>
-      <dd>I build multimodal datasets and use supervised fine-tuning (SFT) and LoRA to adapt Qwen2.5-VL for object localization and grasp prediction.</dd>
+      <dd class="research-tags">
+        <span>Qwen2.5-VL</span>
+        <span>SFT</span>
+        <span>LoRA</span>
+        <span>PyTorch</span>
+      </dd>
     </div>
     <div>
       <dt>Reinforcement Learning</dt>
-      <dd>I design verifiable rewards based on region overlap and contact-point error, then compare GRPO and GSPO with supervised baselines on unseen objects.</dd>
+      <dd class="research-tags">
+        <span>GRPO</span>
+        <span>GSPO</span>
+        <span>Reward Design</span>
+      </dd>
     </div>
     <div>
       <dt>3D Spatial Perception</dt>
-      <dd>I use semantic SLAM to build dense 3D maps and combine multi-view reconstruction with depth completion to locate objects and estimate 6-DoF interaction poses.</dd>
+      <dd class="research-tags">
+        <span>Semantic SLAM</span>
+        <span>3D Reconstruction</span>
+        <span>6-DoF Pose Estimation</span>
+      </dd>
     </div>
     <div>
       <dt>Robotics &amp; Hardware</dt>
-      <dd>I design force-feedback grippers, synchronize cameras with tactile and inertial sensors, and test manipulation on the Franka FR3 and Unitree G1.</dd>
+      <dd class="research-tags">
+        <span>Franka FR3</span>
+        <span>Unitree G1</span>
+        <span>Tactile Sensing</span>
+        <span>Sensor Integration</span>
+      </dd>
     </div>
   </dl>
 </section>
@@ -240,10 +258,12 @@ My research in <strong>Physical AI</strong> investigates how robots can <strong>
   font-weight: 700;
 }
 .technical-expertise dd {
-  margin: 0.3rem 0 0;
-  color: #344056;
-  font-size: 0.91rem;
-  line-height: 1.55;
+  margin: 0.45rem 0 0;
+  gap: 0.35rem;
+}
+.technical-expertise dd span {
+  padding: 0.2rem 0.55rem;
+  font-size: 0.78rem;
 }
 
 .research-trajectory {
